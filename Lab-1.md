@@ -6,3 +6,4 @@
 
 screenshots:
 ![class diagram](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/b2407565d932a66ac20ca2c0f88fbfce2e3ac542/Documentation/class.PNG)
+![analytics graph](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/b2407565d932a66ac20ca2c0f88fbfce2e3ac542/Documentation/analyticsgraph.PNG)
