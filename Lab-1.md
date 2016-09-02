@@ -7,7 +7,7 @@
 Brief description about implementation:
 * Repository name:ASE-assignments
 * created 7-Issues, 3- milestones, board and a burn down chart
-* Implemented class diagram with the following classes  1. user 2.account 3. group 4. media(with location, image, video as children classes) 
+* Implemented class diagram with the following classes  1. user 2.account 3. group 4.friend 5. media(with location, image, video as children classes) 
 
 screenshots:
 ![class diagram](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/b2407565d932a66ac20ca2c0f88fbfce2e3ac542/Documentation/class.PNG)
