@@ -10,3 +10,9 @@ Create an android app that have a login page and page with any of the API
 Screenshots:
   Login page:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/Login_page.png)
+
+   Spinner page:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/Spinner.png)
+
+   Google maps page:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/location.png)
