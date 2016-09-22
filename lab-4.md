@@ -8,11 +8,14 @@ Create an android app that have a login page and page with any of the API
 * Created a login page and page of google maps to display University of missouri kansas city location in satellite view
 
 Screenshots:
-  Login page:
+  ## Login page:
+
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/Login_page.png)
 
-   Spinner page:
+   ## Spinner page:
+
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/Spinner.png)
 
-   Google maps page:
+ ##   Google maps page:
+
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%204/documentation/location.png)
