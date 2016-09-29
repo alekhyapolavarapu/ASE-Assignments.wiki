@@ -14,7 +14,7 @@
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/loginpage%20web.png)
 # Register page:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/register%20page%20web.png)
-# FLICKR + MAPS API
+# FLICKR + MAPS API:
 # Home Page which contains text box to enter the city, basically the mash up I have done  is getting the places of photos that are taken in the city entered and displaying places in google maps with multiple markers
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/homepage%20web.png)
 # After clicking the get places button map view is displayed
@@ -32,5 +32,8 @@
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/homepage.png)
 # Maps page:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/maps%20scrnsht.png)
+
+# TEST CASES:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/testcases.JPG)
 
 
