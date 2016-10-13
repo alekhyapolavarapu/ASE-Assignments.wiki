@@ -20,4 +20,9 @@
 ### **CORDOVA GEOLOCATION PLUGIN** on web with yslow:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationyslowweb.png)
 
+**AND REMAINING PAGES ARE SAME AS THEM IN LAB5**
+### LOGIN PAGE: ON PHONE AND WEB WITH YSLOW:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/loginfon.png)
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/loginpageyslowweb.png)
+
 
