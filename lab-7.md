@@ -33,6 +33,10 @@
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/registerpagefon.png)
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/registeryslowweb.png)
 
+### MASHUP PAGE: ON PHONE AND WEB WITH YSLOW:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/maps%20scrnsht.png)
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/Lab%205/documentation/screenshots/maps%20web.png)
+
 
 
 
