@@ -11,3 +11,8 @@
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationfon.png)
 ### **CORDOVA GEOLOCATION PLUGIN** on web with yslow:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationyslowweb.png)
+**THIS GEO LOCATION PLUGIN HAS BEEN ADDED TO THE MASH_UP PAGE, TO KNOW THE CURRENT LOCATION** as follows:
+### on phone:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/apipagefon.png)
+### on web page:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/apipageyslowweb.png)
