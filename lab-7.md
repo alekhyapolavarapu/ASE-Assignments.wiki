@@ -14,15 +14,27 @@
 ### on web page:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/apipageyslowweb.png)
 
-**ON CLICKING GET LOCATION BUTTON IT NAVIGATES TO CORDOVA GEO LOCATION PLUGIN AND GETS THE CURRENT LOCATION CO_ORDINATES**
+### **ON CLICKING GET LOCATION BUTTON IT NAVIGATES TO CORDOVA GEO LOCATION PLUGIN AND GETS THE CURRENT LOCATION CO_ORDINATES**
 ### **CORDOVA GEOLOCATION PLUGIN**  on phone:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationfon.png)
 ### **CORDOVA GEOLOCATION PLUGIN** on web with yslow:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationyslowweb.png)
 
 **AND REMAINING PAGES ARE SAME AS THEM IN LAB5**
+### HOMEPAGE: ON PHONE AND WEB WITH YSLOW:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/mainpagefon.png)
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/homepageyslowweb.png)
+
 ### LOGIN PAGE: ON PHONE AND WEB WITH YSLOW:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/loginfon.png)
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/loginpageyslowweb.png)
+
+### REGISTER PAGE: ON PHONE AND WEB WITH YSLOW:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/registerpagefon.png)
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/registeryslowweb.png)
+
+
+
+
 
 
