@@ -3,5 +3,11 @@
 ## Brief description about implementation:
 * Implemented cordova plugin **Geo-Location** 
 * Ran the yslow on all Html files
+
+
 ## Screen shots:
-### **CORDOVA GEOLOCATION**
+
+### **CORDOVA GEOLOCATION PLUGIN**  on phone:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationfon.png)
+### **CORDOVA GEOLOCATION PLUGIN** on web with yslow:
+![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%207/documentation/geolocationyslowweb.png)
