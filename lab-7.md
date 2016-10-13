@@ -1,1 +1,7 @@
 # # wiki of lab 7
+# Question: Extend the lab5 project with cordova plugin and run the yslow to all html files
+## Brief description about implementation:
+* Implemented cordova plugin **Geo-Location** 
+* Ran the yslow on all Html files
+## Screen shots:
+### **CORDOVA GEOLOCATION**
