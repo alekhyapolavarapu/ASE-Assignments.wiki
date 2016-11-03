@@ -4,7 +4,8 @@
 * created a register page with basic details
 * After registering, displaying all the details of users with update and delete option
 # screenshots:
-**Register Page**
+
+# Register Page
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%2010/documentation/register.png)
 **User details Page**
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%2010/documentation/userdetailspage.png)
@@ -23,4 +24,4 @@
 # AWS:
 ![](https://github.com/alekhyapolavarapu/ASE-Assignments/blob/master/lab%2010/documentation/AWS.png)
 
-**URL LINK**:### http://crudoperations.7imwvftesk.us-west-2.elasticbeanstalk.com/
+**URL LINK**: ### http://crudoperations.7imwvftesk.us-west-2.elasticbeanstalk.com/
